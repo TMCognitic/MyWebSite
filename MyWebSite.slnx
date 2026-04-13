@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MyApi/MyApi.csproj" />
+  <Project Path="MyWebSite.Bll/MyWebSite.Bll.csproj" Id="63578542-e6b7-4b0e-baf2-80da58fe6fd7" />
+  <Project Path="MyWebSite.Dal/MyWebSite.Dal.csproj" Id="6f234fd2-7c95-457c-87f6-3a83613a6020" />
+  <Project Path="MyWebSite/MyWebSite.csproj" />
+</Solution>

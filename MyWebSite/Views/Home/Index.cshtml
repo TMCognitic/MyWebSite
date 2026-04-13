@@ -1,0 +1,53 @@
+﻿@model IEnumerable<Student>
+
+@{
+    ViewBag.Title = "Liste des étudiants";
+}
+
+<a asp-controller="Home" asp-action="Create">Créer un nouvel étudiant</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th colspan="5" style="text-align:center;">Liste des étudiants</th>
+        </tr>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.LastName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FirstName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.YearResult)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SectionId)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.LastName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FirstName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.YearResult)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SectionId)
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
